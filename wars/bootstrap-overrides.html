@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Specificity war</title><link rel="stylesheet" href="../styles/specificity-lab.css"/></head>
+<body>
+<main class="wrap">
+<p><a href="../roadmap.html">← roadmap</a></p>
+<div class="panel">
+<h1 style="margin-top:0">Гонка специфичности</h1>
+<p class="hint">Кнопка с id побеждает utility с !important только если ещё глубже по селектору — см. инспектор.</p>
+<button type="button" class="btn btn-primary">Сохранить (btn)</button>
+<button type="button" class="btn btn-primary btn-lg" id="save">Сохранить (#save)</button>
+</div>
+</main>
+</body>
+</html>
